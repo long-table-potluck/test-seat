@@ -1,0 +1,9 @@
+{
+  "table": "the-long-table/1",
+  "thanks": "This is a test seat. Please ignore it.",
+  "dish": {
+    "title": "Test seat",
+    "url": "https://table.wechose.life/seat-kit.html",
+    "free_to_use": true
+  }
+}
